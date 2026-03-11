@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sena Şeyda | Portfolyo</title>
+    <meta name="description" content="Sena Şeyda - Yeni Medya ve İletişim Öğrencisi Portfolyosu">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="logo">Sena<span class="accent-text">.</span></a>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Ana Sayfa</a></li>
+            <li><a href="#about" class="nav-link">Hakkımda</a></li>
+            <li><a href="#portfolio" class="nav-link">Portfolyo & CV</a></li>
+            <li><a href="#contact" class="nav-link">İletişim</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header id="home" class="hero section-padding">
+        <div class="hero-content">
+            <div class="subtitle fade-in-up">Hoş Geldiniz</div>
+            <h1 class="title fade-in-up delay-1">Ben <span class="accent-text">Sena Şeyda</span></h1>
+            <h2 class="role fade-in-up delay-2">Yeni Medya ve İletişim Öğrencisi</h2>
+            <p class="description fade-in-up delay-3">
+                Dijital dünyanın dinamiklerini anlayan, yaratıcı içerikler üreten ve modern medya stratejileri geliştiren bir iletişimciyim. 
+                Fikirleri vizyona döküyor, hikayeleri dijital ortamda hayata geçiriyorum.
+            </p>
+            <div class="cta-group fade-in-up delay-4">
+                <a href="#portfolio" class="btn btn-primary">Çalışmalarımı İncele</a>
+                <a href="#contact" class="btn btn-secondary">İletişime Geç</a>
+            </div>
+        </div>
+        
+        <div class="hero-image-wrapper fade-in-left">
+            <div class="image-container">
+                <img src="assets/profile.jpg" alt="Sena Şeyda" class="profile-img">
+                <div class="image-glow"></div>
+                <div class="image-border-anim"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding reveal">
+        <div class="section-header">
+            <div class="section-line"></div>
+            <h2 class="section-title">Hakkımda</h2>
+            <div class="section-line"></div>
+        </div>
+        
+        <div class="about-grid">
+            <div class="about-text">
+                <p>
+                    Merhaba! Ben Sena Şeyda. Yeni Medya ve İletişim öğrencisiyim. Dijital içerik üretimi, sosyal medya yönetimi ve yaratıcı fikir geliştirme konularına büyük ilgi duyuyorum.
+                </p>
+                <p>
+                    Ekip içinde çalışmayı, fikir alışverişini ve birlikte üretmeyi seviyorum. Öğrendiklerimi uygulamaya dökebileceğim projelerde yer alarak kendimi geliştirmeye çalışıyorum.
+                </p>
+                
+                <div class="stats-container">
+                    <div class="stat-item glass-card">
+                        <i class="fa-solid fa-award stat-icon"></i>
+                        <span class="stat-title">Başarı</span>
+                        <span class="stat-value">Yüksek Onur</span>
+                    </div>
+                    <div class="stat-item glass-card">
+                        <i class="fa-solid fa-graduation-cap stat-icon"></i>
+                        <span class="stat-title">Üniversite</span>
+                        <span class="stat-value">Üsküdar Üniv.</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-visuals glass-card">
+                <h3 style="margin-bottom: 20px; font-family: var(--font-heading); color: var(--accent-main);">Yetenekler & Beceriler</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Takım Çalışması</span>
+                    <span class="skill-tag">Yaratıcı Düşünme</span>
+                    <span class="skill-tag">Stratejik Fikir Geliştirme</span>
+                    <span class="skill-tag">Canva (İyi)</span>
+                    <span class="skill-tag">MS Office (İyi)</span>
+                    <span class="skill-tag">CapCut</span>
+                    <span class="skill-tag">R Studio (Orta)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio & CV Section -->
+    <section id="portfolio" class="portfolio section-padding reveal">
+        <div class="section-header">
+            <div class="section-line"></div>
+            <h2 class="section-title">Portfolyo & Medya Ağı</h2>
+            <div class="section-line"></div>
+        </div>
+        
+        <p class="section-subtitle">Eğitim, deneyim ve dijital kimliğime dair tüm detaylar.</p>
+        
+        <!-- CV Timeline -->
+        <div class="cv-container">
+            <div class="cv-column glass-card">
+                <h3 class="cv-title"><i class="fa-solid fa-briefcase"></i> İş Deneyimi</h3>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">09/03/2026 - Devam Ediyor</div>
+                        <h4 class="timeline-role">Digital Content Creator Intern</h4>
+                        <div class="timeline-company">Havadis</div>
+                        <p class="timeline-desc">Dijital içerik üretimi ve yönetimi stajyeri olarak görev almaktayım.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">19.06.2025 – 02.09.2025</div>
+                        <h4 class="timeline-role">Stajyer</h4>
+                        <div class="timeline-company">Fing İstanbul</div>
+                        <p class="timeline-desc">Sosyal medya içerikleri (metin, görsel ve kampanya fikirleri) ürettim. Rakip marka analizleri, influencer araştırmaları ve kampanya yönetim süreçlerine aktif olarak destek verdim.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cv-column glass-card">
+                <h3 class="cv-title"><i class="fa-solid fa-graduation-cap"></i> Eğitim Bilgileri</h3>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022 - 2026</div>
+                        <h4 class="timeline-role">Yeni Medya ve İletişim</h4>
+                        <div class="timeline-company">Üsküdar Üniversitesi İletişim Fakültesi</div>
+                        <p class="timeline-desc">2024–2025 Bahar Dönemi – Yüksek Onur Öğrencisi</p>
+                    </div>
+                </div>
+                
+                <div class="references-section" style="margin-top: 40px;">
+                    <h3 class="cv-title"><i class="fa-solid fa-user-check"></i> Referanslar</h3>
+                    <div class="reference-item">
+                        <strong style="color: var(--text-primary); display: block; margin-bottom: 5px;">Arş. Gör. Dr. Kumsal Kınay Sarsağ</strong>
+                        <p style="color: var(--text-secondary);"><i class="fa-regular fa-envelope"></i> kumsal.kinay@uskudar.edu.tr</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <h3 style="margin: 4rem 0 2rem; text-align: center; font-family: var(--font-heading);">Bağlantılar & Dosyalar</h3>
+        
+        <div class="cards-grid">
+            <!-- CV / Portfolio Card -->
+            <a href="https://drive.google.com/drive/folders/1zL6LHbafGyKRHSctw8lgJFZj7bCN_WGG?ths=true" target="_blank" class="glass-card link-card" rel="noopener noreferrer">
+                <div class="card-icon-wrapper">
+                    <i class="fa-regular fa-folder-open card-icon"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="card-title">Portfolyo & CV</h3>
+                <p class="card-desc">Eğitim geçmişim, yeteneklerim, staj ve proje deneyimlerimin detaylı dökümünü ve tüm çalışmalarımı incelemek için portfolyo dosyalarıma göz atın.</p>
+                <div class="card-action">Drive'da Görüntüle <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <!-- LinkedIn Card -->
+            <a href="https://www.linkedin.com/in/sena-şeyda-216a98324?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" class="glass-card link-card" rel="noopener noreferrer">
+                <div class="card-icon-wrapper">
+                    <i class="fa-brands fa-linkedin-in card-icon"></i>
+                    <div class="icon-glow linkedin-glow"></div>
+                </div>
+                <h3 class="card-title">LinkedIn Ağı</h3>
+                <p class="card-desc">Profesyonel bağlantılarım, güncellemelerim ve sektörle ilgili paylaşımlarımı LinkedIn üzerinden takip edebilir, benimle bağlantı kurabilirsiniz.</p>
+                <div class="card-action">Bağlantı Kur <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding reveal">
+        <div class="section-header">
+            <div class="section-line"></div>
+            <h2 class="section-title">İletişime Geçin</h2>
+            <div class="section-line"></div>
+        </div>
+        
+        <div class="contact-card glass-card">
+            <div class="contact-info">
+                <h3>Birlikte çalışalım mı?</h3>
+                <p>Yeni projeler, staj fırsatları ya da sadece iletişim üzerine sohbet etmek isterseniz bana her zaman dijital kanallarımdan ulaşabilirsiniz.</p>
+                
+                <div class="contact-details" style="margin-bottom: 30px; display: flex; flex-direction: column; gap: 15px;">
+                    <div class="contact-item" style="display: flex; align-items: center; gap: 10px; color: var(--text-primary);">
+                        <i class="fa-solid fa-phone" style="color: var(--accent-main);"></i> 552 140 3332
+                    </div>
+                    <div class="contact-item" style="display: flex; align-items: center; gap: 10px; color: var(--text-primary);">
+                        <i class="fa-regular fa-envelope" style="color: var(--accent-main);"></i> senaseydaa75@gmail.com
+                    </div>
+                    <div class="contact-item" style="display: flex; align-items: center; gap: 10px; color: var(--text-primary);">
+                        <i class="fa-solid fa-location-dot" style="color: var(--accent-main);"></i> Pendik / İstanbul
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/sena-şeyda-216a98324?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" class="social-btn" rel="noopener noreferrer">
+                        <i class="fa-brands fa-linkedin-in"></i> LinkedIn'e Git
+                    </a>
+                </div>
+            </div>
+            <div class="contact-visual">
+                <i class="fa-regular fa-paper-plane"></i>
+                <div class="visual-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Sena<span class="accent-text">.</span></div>
+            <p>&copy; <span id="year"></span> Sena Şeyda. Tüm hakları saklıdır.</p>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/sena-şeyda-216a98324?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
